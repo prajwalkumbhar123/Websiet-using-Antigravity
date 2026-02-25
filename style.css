@@ -19,7 +19,7 @@
 body.dark-theme {
     --bg-main: #121212;
     --text-primary: #f2f2f2;
-    --text-secondary: #a0a0a0;
+    --text-secondary: #ffffff;
     --glass-bg: rgba(30, 30, 30, 0.7);
     --glass-border: rgba(255, 255, 255, 0.1);
     --shadow-soft: 0 10px 40px rgba(0, 0, 0, 0.3);
@@ -221,7 +221,7 @@ nav.scrolled {
 }
 
 .btn-primary {
-    background-color: var(--text-primary);
+    background-color: black;
     color: white;
 }
 
@@ -316,7 +316,7 @@ nav.scrolled {
     font-size: 0.9rem;
     border: 1px solid var(--glass-border);
     backdrop-filter: blur(10px);
-    background: rgba(255, 255, 255, 0.8);
+    background:#0a000057;
     box-shadow: var(--shadow-soft);
 }
 
@@ -600,7 +600,7 @@ nav.scrolled {
 
 .pricing-card.featured {
     transform: scale(1.05);
-    background: white;
+    background: #0e3530;
     border-color: var(--accent);
     box-shadow: var(--shadow-medium);
 }
@@ -752,7 +752,7 @@ nav.scrolled {
     padding: 1.2rem 1.5rem;
     border-radius: 16px;
     border: 1px solid var(--glass-border);
-    background: rgba(255, 255, 255, 0.5);
+    background: rgb(255 255 255 / 0%);
     font-family: inherit;
     font-size: 1rem;
     outline: none;
